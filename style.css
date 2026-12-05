@@ -1,0 +1,174 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7ff;
+    color: #26324a;
+    margin: 0;
+    line-height: 1.6;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #253858;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 30px;
+    width: 85%;
+    max-width: 1000px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #253858;
+    margin-bottom: 15px;
+}
+
+#home {
+    text-align: center;
+}
+
+#home img {
+    width: 150px;
+    border-radius: 50%;
+    margin-top: 15px;
+}
+
+#projects article {
+    background-color: #edf2ff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #253858;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #253858;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+a {
+    color: #5267d8;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #263b9b;
+    text-decoration: underline;
+}
+
+button {
+    background-color: #5267d8;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #263b9b;
+    transform: translateY(-2px);
+}
+/* Project Cards Layout */
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-container article {
+    flex: 1;
+    min-width: 200px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.project-container article:hover {
+    transform: translateY(-5px);
+}
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    .project-container {
+        flex-direction: column;
+    }
+
+    .project-container article {
+        width: 100%;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    body {
+        padding: 10px;
+    }
+}
